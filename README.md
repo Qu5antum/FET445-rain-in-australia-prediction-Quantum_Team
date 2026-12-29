@@ -4,15 +4,19 @@
 
 Bu proje **FET445 Veri Madenciliği** dersi için hazırlanmıştır.
 
+## Sunum
+
+Proje sunumuna [buradan](https://www.youtube.com/watch?v=5s9vyDg_z7k) ulaşabilirsiniz.
+
 ## Ekip
 
 **Quantum Team**
 
 ## Ekip Üyeleri
 
-- Yerassyl Khan Akhmetov
-- Batuhan Meral
-- Hamza Bayır
+- Yerassyl Khan Akhmetov - 23040301034
+- Batuhan Meral - 23040301094
+- Hamza Bayır - 23040301041
 
 ## Proje Tanımı
 
